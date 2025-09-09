@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>بوت تداول العملات الرقمية لمنصة Weex</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body { font-family: 'Cairo', Arial, sans-serif; background: #181f2a; color: #fff; margin: 0; }
+    .container { max-width: 500px; margin: 50px auto; background: #222b3a; padding:  مثال أولي على واجهة HTML لبوت التداول، مع بعض الوظ30px; border-radius: 12px; box-shadow: 0 4px 8px #0003;}
+    h1 { color: #ffc700; text-align: center; }
+ائف الجاڤاسكريبت الأساسية (الواجهة فقط – الربط مع منصة    label { display: block; margin-top: 20px; }
+    input, select { width: 100%; padding: 10px; margin-top: 8px; border-radius: 6px; border: none; background: #1c Weex يحتاج API Key وتوثيق المنصة):
+
+```html name=index.html2532; color: #fff; }
+    button { background: #ffc
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>بوت تداول عملات رقمية700; color: #222b3a; border: none; padding: 12px 20px; border-radius: 6px; margin-top: 18px; width: 100 - منصة Weex</title>
+    <style>
+        body { font%; font-weight: bold; cursor: pointer;}
+    .response { margin-top: 25px; background: #1c2532; padding:-family: 'Cairo', sans-serif; background: #f5f5f5; margin: 0; padding: 0; }
+        .container { max-width: 15px; border-radius: 8px; min-height: 42px;}
+  </style>
+</head>
+<body>
+  <div class="container">
+    < 500px; margin: 40px auto; background: #fffh1>بوت تداول Weex</h1>
+    <form id="tradeForm">
+      <label for="pair">زوج العملة:</label>
+      <select id="pair" name="pair">
+        <option value="BTC/USDT">BTC/USDT</option>
+        <option value="ETH/USDT">ETH/USDT</option>
+        <option value="; padding: 24px; border-radius: 12px; box-shadow: BNB/USDT">BNB/USDT</option>
+        <!-- أضف المزيد حسب الحاجة -->
+      </select>
+
+      <label for="type">نوع العملية:</label>
+      <select id="type" name="type">
+        <option value="buy">شراء</option>
+        <option value="sell">بيع</option>
+      </select>
+
+      <label for="amount">المبلغ:</label>
+      <input type="number" id="amount" name="amount" min="0" step="0.0001" required>
+
+      <button type0 2px 8px rgba(0,0,0,0.1);}
+        h2 { color: #222; text-align: center; }
+        label { display: block="submit">تنفيذ الصفقة</button>
+    </form>
+    <div; margin-top: 16px; }
+        input, select { width: 100%; padding: 8px; margin-top: 6px; border-radius: 6px; border: 1px solid #ccc; }
+        button { background: #009688; color: #fff; border: none; padding: 12px; width: 100%; margin-top: 20px; border-radius: 6px; class="response" id="response"></div>
+  </div>
+
+  cursor: pointer; font-size: 16px;}
+        button:disabled { background: #ccc; }
+        .log { background: #eee; padding: 12px; margin-top: 20px; border-radius <script>
+    document.getElementById('tradeForm').: 6px; height: 120px; overflow-y: auto; font-size: addEventListener('submit', function(e) {
+      e.preventDefault();
+      // هذه مجرد محاكاة! يجب الربط بـ Weex15px; }
+    </style>
+</head>
+<body>
+    <div class=" API هنا.
+      const pair = document.getElementById('pair').value;
+      const type = document.getElementById('type').value;
+      const amount = document.getcontainer">
+        <h2>بوت تداول Weex</h2>
+        <ElementById('amount').value;
+      // مكان منطق البform id="tradeForm">
+وت والتح            <label>زوج العملةليل
+      document.getElementById('response (مثال: BTC/USDT)</label>
+            <input type').textContent =
+        `تم إرسال طلب ${type === 'buy="text" id="symbol" placeholder="أدخل الزوج" required>
+            
+            <label>نوع العملية</label>
+            <select id="side">
+                <option value="buy">شراء</option>
+                <option value="sell">بيع</option>
+            </select>
+' ? 'شراء' : 'بيع'} ${amount} من زوج ${pair} (مح            
+            <label>الكمية</label>
+            <input type="number" id="amount" min="0.0001" step="اكاة فقط).`;
+    });
+  </script>
+</body>
+</html>
